@@ -1,0 +1,12 @@
+{
+  "name": "bsa-stock",
+  "version": "1.0.0",
+  "description": "BSA-Stock — British School Algiers Inventory Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "British School Algiers",
+  "license": "ISC"
+}
